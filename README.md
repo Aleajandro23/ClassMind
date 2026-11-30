@@ -1,0 +1,2 @@
+# ClassMind
+Usa Ia Agentica
